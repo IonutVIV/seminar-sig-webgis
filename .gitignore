@@ -1,0 +1,9 @@
+rsconnect/
+*.bak
+TEST.txt
+WPS.txt
+.RData
+.Rhistory
+Audit.R
+schema.sql
+*.zip

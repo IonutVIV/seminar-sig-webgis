@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bucuresti Cartier Digital</title>
+    
+    <!-- 1. OpenLayers CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v9.2.4/ol.css">
+    
+    <!-- 2. Fișierul tău CSS personalizat -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Containerul principal al hărții -->
+    <div id="map"></div>
+
+    <!-- Containerul pentru Pop-up -->
+    <div id="popup" class="ol-popup">
+        <div id="popup-content"></div>
+    </div>
+
+    <!-- 3. OpenLayers JS (CDN - calea corectă include /dist/) -->
+    <script src="https://cdn.jsdelivr.net/npm/ol@v9.2.4/dist/ol.js"></script>
+    
+    <!-- 4. Scriptul tău de inițializare a hărții -->
+    <script src="main.js"></script>
+</body>
+</html>
